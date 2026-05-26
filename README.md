@@ -3,8 +3,6 @@
 > A curated collection of YARA detection rules for SOC analysts and threat hunters, covering malware, ransomware, RATs/backdoors, phishing documents, and web shells.
 
 **Author:** Anton Marinov ([@AntonSMarinov](https://github.com/AntonSMarinov))  
-**LinkedIn:** [anton-marinov-44875b6a](https://www.linkedin.com/in/anton-marinov-44875b6a/)
-
 ---
 
 ## Contents
